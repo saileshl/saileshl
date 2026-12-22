@@ -1,0 +1,9 @@
+profile/node_modules/
+profile/lib/
+profile/data/
+profile/config.json
+profile/fetch.mjs
+profile/render.mjs
+profile/package.json
+profile/package-lock.json
+profile/cards/*.mjs
