@@ -110,7 +110,7 @@
       style="--target:64.3px;animation:gaugeDraw 1.8s cubic-bezier(.22,1,.36,1) both"/>
     <circle cx="132" cy="114" r="53" fill="none" stroke="#242429" stroke-width="0.8" stroke-dasharray="2 4"/>
 
-    <text x="132" y="122" text-anchor="middle" font-family="DisplaySerif, serif" font-size="48" fill="url(#silverText)">926</text>
+    <text x="132" y="122" text-anchor="middle" font-family="DisplaySerif, serif" font-size="48" fill="url(#silverText)">869</text>
     <text x="132" y="141" text-anchor="middle" font-family="TechMono, monospace" font-size="8.6" letter-spacing="2" fill="#A1A1AA">COMMITS</text>
     <text x="132" y="154" text-anchor="middle" font-family="TechMono, monospace" font-size="8" letter-spacing="1.4" fill="#71717A">2022–2026</text>
   </g>

@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-<img src="profile/cards/metrics-commits.svg" width="49.4%" alt="Commits: 926 (2022–2026)" />
+<img src="profile/cards/metrics-commits.svg" width="49.4%" alt="Commits: 869 (2022–2026)" />
 <img src="profile/cards/metrics-languages.svg" width="49.4%" alt="Language Spectrum" />
 </p>
 
